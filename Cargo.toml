@@ -1,0 +1,14 @@
+[package]
+name = "kinematics"
+version = "0.1.0"
+edition = "2021"
+description = "Constant-acceleration 1D, 2D, and 3D kinematics, reference frames, models, and trajectories."
+license = "MIT"
+readme = "README.md"
+author = "Romi Shalom<romishalom01@gmail.com>"
+repository = "https://github.com/romishalom/kinematics"
+documentation = "https://docs.rs/kinematics"
+keywords = ["kinematics", "physics", "motion", "trajectory", "simulation"]
+categories = ["science", "simulation", "mathematics"]
+
+[dependencies]
